@@ -52,7 +52,7 @@ export const site = {
  * current official DPDP Rules notified by MeitY (https://www.meity.gov.in) and update here.
  */
 export const DPDP = {
-  obligationsDate: "13 May 2027",
+  obligationsDate: "13\u00a0May 2027",
   maxPenalty: "Rs 250 crore",
   get statement() {
     return `The main obligations of the Digital Personal Data Protection Act take effect on ${this.obligationsDate}, and penalties can reach ${this.maxPenalty}.`;
