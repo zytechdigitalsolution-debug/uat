@@ -54,7 +54,7 @@ function ExampleReportCard() {
             <span className="font-medium">{r.label}</span>
             <span
               className={`shrink-0 rounded-full px-2.5 py-0.5 text-xs font-bold ${
-                r.level === "High" ? "bg-fix/10 text-fix" : "bg-find/10 text-find"
+                r.level === "High" ? "bg-fix/10 text-fix-hover" : "bg-find/10 text-find"
               }`}
             >
               {r.level}
@@ -83,7 +83,7 @@ export default function HomePage() {
       <section aria-label="Zytech at a glance" className="border-b border-rule bg-white">
         <dl className="container-content grid grid-cols-2 gap-x-6 gap-y-8 py-10 md:grid-cols-4">
           {facts.map((f) => (
-            <div key={f.label} className="flex flex-col-reverse">
+            <div key={f.label} className="flex flex-col-reverse justify-end">
               <dt className="mt-1 text-sm text-muted md:text-base">{f.label}</dt>
               <dd className="font-heading text-3xl font-bold text-ink md:text-4xl">{f.value}</dd>
             </div>
