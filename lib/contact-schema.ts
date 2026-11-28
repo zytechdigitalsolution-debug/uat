@@ -1,6 +1,9 @@
 import { z } from "zod";
 import { companySizes, industryOptions, serviceOptions } from "@/content/contact";
 
+// The site's Content-Security-Policy forbids eval; tell zod not to probe for it.
+z.config({ jitless: true });
+
 export const MIN_FILL_TIME_MS = 3000;
 
 const serviceValues = serviceOptions.map((s) => s.value) as [
@@ -11,24 +14,24 @@ const serviceValues = serviceOptions.map((s) => s.value) as [
 /** Fields the visitor fills in. Shared by the client form and the API route. */
 export const contactFieldsSchema = z.object({
   name: z
-    .string()
+    .string("Please enter your name.")
     .trim()
     .min(2, "Please enter your name.")
     .max(100, "Please keep your name under 100 characters."),
   email: z
-    .string()
+    .string("Please enter a valid work email address.")
     .trim()
     .max(200, "Please keep your email under 200 characters.")
     .pipe(z.email("Please enter a valid work email address.")),
   phone: z
-    .string()
+    .string("Please enter a valid phone number.")
     .trim()
     .max(25, "Please enter a valid phone number.")
     .refine((v) => v === "" || /^\+?[\d\s()-]{7,25}$/.test(v), "Please enter a valid phone number.")
     .optional()
     .default(""),
   company: z
-    .string()
+    .string("Please enter your company name.")
     .trim()
     .min(1, "Please enter your company name.")
     .max(150, "Please keep the company name under 150 characters."),
@@ -36,7 +39,7 @@ export const contactFieldsSchema = z.object({
   industry: z.enum(industryOptions, { error: "Please choose your industry." }),
   service: z.enum(serviceValues, { error: "Please choose a service." }),
   message: z
-    .string()
+    .string("Please tell us a little more (at least 10 characters).")
     .trim()
     .min(10, "Please tell us a little more (at least 10 characters).")
     .max(5000, "Please keep your message under 5000 characters."),

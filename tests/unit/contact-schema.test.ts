@@ -72,3 +72,16 @@ describe("serviceLabel", () => {
     expect(serviceLabel("unknown")).toBe("unknown");
   });
 });
+
+describe("missing fields", () => {
+  it("use friendly messages, not generic type errors", () => {
+    const r = contactFieldsSchema.safeParse({});
+    expect(r.success).toBe(false);
+    if (r.success) return;
+    const errors = toFieldErrors(r.error);
+    expect(errors.name).toBe("Please enter your name.");
+    expect(errors.email).toBe("Please enter a valid work email address.");
+    expect(errors.company).toBe("Please enter your company name.");
+    expect(errors.message).toMatch(/at least 10 characters/);
+  });
+});
