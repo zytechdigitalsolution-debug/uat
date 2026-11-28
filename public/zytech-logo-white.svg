@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 48" role="img" aria-label="Zytech">
+  <g transform="translate(0 0) scale(0.75)">
+    <rect x="1" y="1" width="62" height="62" rx="13" fill="#16394A" stroke="#C9D6DA" stroke-opacity="0.35" stroke-width="2"/>
+    <rect x="16" y="15" width="32" height="7" rx="2" fill="#5AA2F0"/>
+    <path d="M41 22h7.5L23 42h-7.5z" fill="#FF8A5B"/>
+    <rect x="16" y="42" width="32" height="7" rx="2" fill="#4CC38A"/>
+  </g>
+  <text x="60" y="33" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="0.5" fill="#FFFFFF">Zytech</text>
+</svg>
