@@ -73,16 +73,16 @@ ServicesExplorer, Accordion (FAQ, ARIA button/region), ComparisonTable, CTABand,
 ## Checklist
 
 - [x] PLAN.md
-- [ ] Scaffold, Tailwind tokens, fonts
-- [ ] Shared components
-- [ ] Content files (placeholders centralised in content/site.ts)
-- [ ] Pages: /, /find-fix-prove, /services, /ai-services, /plans, /about, /contact, /privacy, /terms, 404
-- [ ] Contact API: zod, honeypot, min fill time, rate limit, escaping, Resend, auto-reply
-- [ ] Vitest + Playwright tests
-- [ ] SEO: metadata, canonical, OG/Twitter, JSON-LD, sitemap, robots
-- [ ] Security headers (CSP, XFO, Referrer-Policy, Permissions-Policy, HSTS)
-- [ ] Optional cookieless analytics behind env flag
-- [ ] Responsive check at 360 / 768 / 1280
-- [ ] Lighthouse ≥ 95 on all four categories
-- [ ] README: local setup, env vars, editing content, Vercel, GoDaddy DNS
-- [ ] CI workflow
+- [x] Scaffold, Tailwind tokens, fonts
+- [x] Shared components
+- [x] Content files (placeholders centralised in content/site.ts)
+- [x] Pages: /, /find-fix-prove, /services, /ai-services, /plans, /about, /contact, /privacy, /terms, 404
+- [x] Contact API: zod, honeypot, min fill time, rate limit, escaping, Resend, auto-reply
+- [x] Vitest + Playwright tests
+- [x] SEO: metadata, canonical, OG/Twitter, JSON-LD, sitemap, robots
+- [x] Security headers (CSP, XFO, Referrer-Policy, Permissions-Policy, HSTS)
+- [x] Optional cookieless analytics behind env flag
+- [x] Responsive check at 360 / 768 / 1280
+- [x] Lighthouse ≥ 95 on all four categories
+- [x] README: local setup, env vars, editing content, Vercel, GoDaddy DNS
+- [x] CI workflow
