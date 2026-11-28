@@ -1,0 +1,15 @@
+node_modules
+.next
+out
+coverage
+playwright-report
+test-results
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+.vercel
+
+# Environment files: never commit secrets
+.env
+.env.*
+!.env.example
