@@ -143,7 +143,7 @@ export const coverage: CoverageRow[] = [
     area: "DPDP and privacy",
     find: "DPDP gap assessment",
     fix: "Consent management and notices",
-    prove: "DPDP evidence and VDPO records",
+    prove: "DPDP evidence and vDPO records",
   },
   {
     area: "Resilience",
@@ -169,7 +169,7 @@ export const planMapping = [
   {
     plan: "Complete",
     stages: "Find + Fix + Prove",
-    body: "Everything in Managed, plus vCISO, VDPO, consent management and the evidence pack.",
+    body: "Everything in Managed, plus vCISO, vDPO, consent management and the evidence pack.",
     href: "/plans#complete",
   },
 ];

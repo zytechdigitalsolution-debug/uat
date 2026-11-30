@@ -144,7 +144,7 @@ export const serviceGroups: ServiceGroup[] = [
         body: "A virtual chief information security officer for strategy, reporting and decisions.",
       },
       {
-        title: "VDPO",
+        title: "vDPO",
         body: "An outsourced data protection officer to meet DPDP obligations.",
       },
       {

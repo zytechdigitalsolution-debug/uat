@@ -79,7 +79,7 @@ export const focusAreas: CardItem[] = [
     accent: "fix",
   },
   {
-    title: "vCISO and VDPO",
+    title: "vCISO and vDPO",
     body: "Part-time security leadership and an outsourced data protection officer.",
     href: "/services#people",
     icon: "userCheck",
@@ -211,7 +211,7 @@ export const explorerServices: ExplorerService[] = [
     icon: "userCheck",
   },
   {
-    title: "VDPO and DPDP compliance",
+    title: "vDPO and DPDP compliance",
     body: "Outsourced data protection officer and DPDP readiness.",
     category: "leadership",
     href: "/services#people",
@@ -331,7 +331,7 @@ export const homeFaq: FaqItem[] = [
   },
   {
     q: "Can you help us with DPDP compliance?",
-    a: "Yes. We run DPDP gap assessments and data mapping, set up consent management and breach notification readiness, and can act as your outsourced data protection officer (VDPO).",
+    a: "Yes. We run DPDP gap assessments and data mapping, set up consent management and breach notification readiness, and can act as your outsourced data protection officer (vDPO).",
   },
   {
     q: "How much does it cost?",

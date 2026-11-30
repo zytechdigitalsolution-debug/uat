@@ -13,7 +13,7 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "Cyber security services: audits, penetration testing, managed SOC, vCISO",
   description:
-    "Cyber security services in India: process audits, ISO 27001 and SOC 2 readiness, penetration testing, managed SOC and MDR, security tools, vCISO, VDPO and DPDP compliance.",
+    "Cyber security services in India: process audits, ISO 27001 and SOC 2 readiness, penetration testing, managed SOC and MDR, security tools, vCISO, vDPO and DPDP compliance.",
   path: "/services",
 });
 

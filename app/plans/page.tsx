@@ -13,7 +13,7 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "Plans: Security as a Service subscriptions",
   description:
-    "Compare Zytech's Foundation, Managed and Complete cyber security plans: risk assessment, managed SOC monitoring, security tools, vCISO, VDPO and DPDP evidence. Contact us for pricing.",
+    "Compare Zytech's Foundation, Managed and Complete cyber security plans: risk assessment, managed SOC monitoring, security tools, vCISO, vDPO and DPDP evidence. Contact us for pricing.",
   path: "/plans",
 });
 

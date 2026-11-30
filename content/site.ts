@@ -89,7 +89,7 @@ export const servicesMenu: (LinkItem & { description: string })[] = [
   {
     label: "Leadership, privacy and people",
     href: "/services#people",
-    description: "vCISO, VDPO, DPDP compliance, training",
+    description: "vCISO, vDPO, DPDP compliance, training",
   },
   { label: "AI services", href: "/ai-services", description: "Use AI safely and defend faster" },
 ];
@@ -119,7 +119,7 @@ export const footerNav: { heading: string; links: LinkItem[] }[] = [
       { label: "Technical testing", href: "/services#testing" },
       { label: "Managed security", href: "/services#managed" },
       { label: "Security tools", href: "/services#tools" },
-      { label: "vCISO, VDPO and DPDP", href: "/services#people" },
+      { label: "vCISO, vDPO and DPDP", href: "/services#people" },
       { label: "AI services", href: "/ai-services" },
     ],
   },

@@ -37,7 +37,7 @@ export const plans: Plan[] = [
     accent: "prove",
     tagline: "Leadership, privacy and proof for customers and auditors.",
     includesFrom: "Everything in Managed, plus:",
-    features: ["vCISO", "VDPO", "Consent management", "Audit-ready evidence pack"],
+    features: ["vCISO", "vDPO", "Consent management", "Audit-ready evidence pack"],
   },
 ];
 
@@ -50,7 +50,7 @@ export const comparison: ComparisonRow[] = [
   { feature: "24x7 monitoring by our AI-driven SOC", values: [false, true, true] },
   { feature: "Manpower support for fixes and retests", values: [false, true, true] },
   { feature: "vCISO", values: [false, false, true] },
-  { feature: "VDPO (outsourced data protection officer)", values: [false, false, true] },
+  { feature: "vDPO (outsourced data protection officer)", values: [false, false, true] },
   { feature: "Consent management", values: [false, false, true] },
   { feature: "Audit-ready evidence pack", values: [false, false, true] },
 ];

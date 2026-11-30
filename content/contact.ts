@@ -26,7 +26,7 @@ export const serviceOptions = [
   { value: "managed", label: "Managed plan" },
   { value: "complete", label: "Complete plan" },
   { value: "audit", label: "Process or technical audit" },
-  { value: "vciso", label: "vCISO or VDPO" },
+  { value: "vciso", label: "vCISO or vDPO" },
   { value: "dpdp", label: "DPDP readiness" },
   { value: "ai", label: "AI services" },
   { value: "other", label: "Something else" },
