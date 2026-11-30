@@ -1,4 +1,3 @@
-import { Plus } from "lucide-react";
 import { Accordion } from "@/components/Accordion";
 import { CTABand } from "@/components/CTABand";
 import { ComparisonTable } from "@/components/ComparisonTable";
@@ -57,13 +56,10 @@ export default function PlansPage() {
           title="Add what your business needs"
           intro="Available on any plan and quoted separately."
         />
-        <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        <ul className="grid gap-x-8 gap-y-3 sm:grid-cols-2 lg:grid-cols-4">
           {addOns.map((a) => (
-            <li
-              key={a}
-              className="flex items-center gap-2 rounded-lg border border-rule bg-white px-4 py-3 font-medium"
-            >
-              <Plus className="size-4 shrink-0 text-fix" aria-hidden="true" />
+            <li key={a} className="flex items-start gap-3 border-b border-rule pb-3 font-medium">
+              <span className="mt-2.5 size-1.5 shrink-0 rounded-full bg-fix" aria-hidden="true" />
               {a}
             </li>
           ))}
