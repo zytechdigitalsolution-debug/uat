@@ -143,7 +143,7 @@ inside `/app`. It needs no `npm` at runtime.
 
 ## Deploy to cPanel (shared hosting, no Node.js)
 
-`SITE_URL=https://www.yourdomain.in bash scripts/build-cpanel.sh` builds a static copy of the site into
+`SITE_URL=https://zytechdigitalsolutions.com bash scripts/build-cpanel.sh` builds a static copy of the site into
 `dist/zytech-cpanel.zip`. The Node.js API route is replaced by [`cpanel/contact.php`](cpanel/contact.php)
 (same validation, honeypot, minimum fill time and rate limit), and the security headers and clean URLs
 come from [`cpanel/.htaccess`](cpanel/.htaccess).
