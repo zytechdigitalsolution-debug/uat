@@ -1,0 +1,6 @@
+User-Agent: *
+Allow: /
+Disallow: /api/
+
+Host: https://zytechdigitalsolutions.com
+Sitemap: https://zytechdigitalsolutions.com/sitemap.xml

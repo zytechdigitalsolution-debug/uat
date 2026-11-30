@@ -1,0 +1,8 @@
+---
+# Used by cPanel Git Version Control ("Deploy HEAD Commit") on the cpanel-deploy branch.
+# Copies the site into public_html. contact-config.php is never overwritten, so your
+# email settings on the server are kept.
+deployment:
+  tasks:
+    - export DEPLOYPATH=$HOME/public_html/
+    - /usr/bin/rsync -a --exclude=.git --exclude=.cpanel.yml --exclude=contact-config.php ./ $DEPLOYPATH
