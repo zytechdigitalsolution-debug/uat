@@ -141,6 +141,23 @@ inside `/app`. It needs no `npm` at runtime.
 4. The container listens on port 3000 by default. If the host sets `PORT`, the server uses that
    instead.
 
+## Deploy to cPanel (shared hosting, no Node.js)
+
+`SITE_URL=https://www.yourdomain.in bash scripts/build-cpanel.sh` builds a static copy of the site into
+`dist/zytech-cpanel.zip`. The Node.js API route is replaced by [`cpanel/contact.php`](cpanel/contact.php)
+(same validation, honeypot, minimum fill time and rate limit), and the security headers and clean URLs
+come from [`cpanel/.htaccess`](cpanel/.htaccess).
+
+1. In cPanel → **File Manager** → `public_html`, upload the zip and choose **Extract**. Turn on
+   **Settings → Show Hidden Files** to see `.htaccess`.
+2. Edit `contact-config.php`: set `to` (where enquiries go) and `from` (a mailbox on your domain,
+   created in cPanel → **Email Accounts**). Optionally add a Resend API key.
+3. Install an SSL certificate (cPanel → **SSL/TLS Status** → Run AutoSSL). Until it is active, comment
+   out the two "Force HTTPS" lines in `.htaccess`.
+4. Needs PHP 8.0 or newer (cPanel → **Select PHP Version**).
+
+The domain is built into the pages, sitemap and social tags, so rebuild the zip if it changes.
+
 ### Resend: verify your sending domain
 
 1. In Resend → **Domains → Add Domain**, enter your domain (or a subdomain such as `mail.yourdomain.in`).

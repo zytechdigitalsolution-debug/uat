@@ -30,14 +30,20 @@ const securityHeaders = [
   { key: "Cross-Origin-Opener-Policy", value: "same-origin" },
 ];
 
-const nextConfig: NextConfig = {
-  // Emits a self-contained server in .next/standalone, used by the Dockerfile.
-  output: "standalone",
-  poweredByHeader: false,
-  reactStrictMode: true,
-  async headers() {
-    return [{ source: "/(.*)", headers: securityHeaders }];
-  },
-};
+// STATIC_EXPORT=1 builds plain HTML files for shared hosting (cPanel); see scripts/build-cpanel.sh.
+// There the headers come from cpanel/.htaccess and the form posts to cpanel/contact.php.
+const isStaticExport = process.env.STATIC_EXPORT === "1";
+
+const nextConfig: NextConfig = isStaticExport
+  ? { output: "export", poweredByHeader: false, reactStrictMode: true }
+  : {
+      // Emits a self-contained server in .next/standalone, used by the Dockerfile.
+      output: "standalone",
+      poweredByHeader: false,
+      reactStrictMode: true,
+      async headers() {
+        return [{ source: "/(.*)", headers: securityHeaders }];
+      },
+    };
 
 export default nextConfig;
