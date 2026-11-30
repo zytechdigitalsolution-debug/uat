@@ -2,7 +2,10 @@
 # Used by cPanel Git Version Control ("Deploy HEAD Commit") on the cpanel-deploy branch.
 # Copies the site into public_html. contact-config.php is never overwritten, so your
 # email settings on the server are kept.
+# -rlt copies files without changing the permissions or group of public_html itself
+# (rsync -a once set it to 0700, which made the whole site return 403).
 deployment:
   tasks:
     - export DEPLOYPATH=$HOME/public_html/
-    - /usr/bin/rsync -a --exclude=.git --exclude=.cpanel.yml --exclude=contact-config.php ./ $DEPLOYPATH
+    - /usr/bin/rsync -rlt --exclude=.git --exclude=.cpanel.yml --exclude=contact-config.php ./ $DEPLOYPATH
+    - /bin/chmod 755 $DEPLOYPATH
