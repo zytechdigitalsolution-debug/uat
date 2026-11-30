@@ -127,6 +127,20 @@ On failure the visitor sees a clear message with your email address as a fallbac
 5. Optional: **Analytics** tab → enable Web Analytics, then set `NEXT_PUBLIC_ANALYTICS_ENABLED=true` and
    redeploy.
 
+## Deploy with Docker (GoDaddy or any container host)
+
+The [`Dockerfile`](Dockerfile) builds the site and runs Next.js's standalone server (`node server.js`)
+inside `/app`. It needs no `npm` at runtime.
+
+1. Point the host at this repository, branch `main`, root directory empty, and choose Docker /
+   Dockerfile as the build method.
+2. Pass `NEXT_PUBLIC_SITE_URL` (and optionally `NEXT_PUBLIC_ANALYTICS_ENABLED`) as **build** arguments:
+   they are baked into the pages at build time.
+3. Set `RESEND_API_KEY`, `CONTACT_TO_EMAIL` and `CONTACT_FROM_EMAIL` as **runtime** environment
+   variables.
+4. The container listens on port 3000 by default. If the host sets `PORT`, the server uses that
+   instead.
+
 ### Resend: verify your sending domain
 
 1. In Resend → **Domains → Add Domain**, enter your domain (or a subdomain such as `mail.yourdomain.in`).

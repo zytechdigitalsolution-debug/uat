@@ -31,6 +31,8 @@ const securityHeaders = [
 ];
 
 const nextConfig: NextConfig = {
+  // Emits a self-contained server in .next/standalone, used by the Dockerfile.
+  output: "standalone",
   poweredByHeader: false,
   reactStrictMode: true,
   async headers() {
