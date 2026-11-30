@@ -59,10 +59,11 @@ export const model = {
   ],
 };
 
+/** People with an empty name are left out; the section is hidden when nobody is listed. */
 export const leadership = [
   { name: site.people.founder.name, role: site.people.founder.role },
   { name: site.people.leader.name, role: site.people.leader.role },
-];
+].filter((p) => p.name !== "");
 
 export const registeredDetails = [
   { label: "Legal name", value: site.legal.companyName },

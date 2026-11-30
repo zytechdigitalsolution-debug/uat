@@ -73,7 +73,7 @@ export function Footer() {
           <p>
             © {year} {site.legal.companyName}. All rights reserved.
           </p>
-          <p>CIN: {site.legal.cin}</p>
+          {site.legal.cin && <p>CIN: {site.legal.cin}</p>}
         </div>
       </div>
     </footer>

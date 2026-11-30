@@ -6,16 +6,16 @@ import type { LinkItem } from "./types";
  * Replace each bracketed value before launch.
  */
 export const placeholders = {
-  city: "[CITY]",
+  city: "" as string,
   email: "contact@zytechdigitalsolutions.com",
-  /** Leave phone or address empty ("") to hide it everywhere on the site. */
+  /** Leave a value empty ("") to hide it everywhere on the site. */
   phone: "" as string,
   address: "" as string,
   legalCompanyName: "Zytech Digital Solution Private Limited",
-  cin: "[CIN]",
-  founderName: "[FOUNDER NAME]",
-  leaderName: "[LEADER NAME]",
-  leaderRole: "[LEADER ROLE]",
+  cin: "" as string,
+  founderName: "" as string,
+  leaderName: "" as string,
+  leaderRole: "" as string,
 } as const;
 
 /** True while a value is still a bracketed placeholder. Used to avoid broken mailto/tel links. */

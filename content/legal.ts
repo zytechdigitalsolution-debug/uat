@@ -14,12 +14,13 @@ export interface LegalSection {
 }
 
 const company = `${site.legal.companyName} ("${site.name}", "we", "us")`;
+const cin = site.legal.cin ? `, CIN ${site.legal.cin}` : "";
 
 export const privacySections: LegalSection[] = [
   {
     heading: "Who we are",
     paragraphs: [
-      `This website is run by ${company}, CIN ${site.legal.cin}${site.contact.address ? `, ${site.contact.address}` : ""}. We are the data fiduciary for the personal data described here, under India's Digital Personal Data Protection Act, 2023 (DPDP Act).`,
+      `This website is run by ${company}${cin}${site.contact.address ? `, ${site.contact.address}` : ""}. We are the data fiduciary for the personal data described here, under India's Digital Personal Data Protection Act, 2023 (DPDP Act).`,
       `For any privacy question or request, email ${site.contact.email}.`,
     ],
   },
@@ -99,7 +100,7 @@ export const termsSections: LegalSection[] = [
   {
     heading: "About these terms",
     paragraphs: [
-      `These terms apply to your use of this website, run by ${company}, CIN ${site.legal.cin}. By using the website you agree to them.`,
+      `These terms apply to your use of this website, run by ${company}${cin}. By using the website you agree to them.`,
     ],
   },
   {
@@ -144,7 +145,9 @@ export const termsSections: LegalSection[] = [
   {
     heading: "Governing law",
     paragraphs: [
-      `These terms are governed by the laws of India. Courts in ${site.contact.city} have jurisdiction.`,
+      site.contact.city
+        ? `These terms are governed by the laws of India. Courts in ${site.contact.city} have jurisdiction.`
+        : "These terms are governed by the laws of India, and the courts of India have jurisdiction.",
     ],
   },
   {

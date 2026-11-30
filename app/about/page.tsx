@@ -83,29 +83,31 @@ export default function AboutPage() {
         </div>
       </Section>
 
-      <Section tone="grey" labelledBy="leadership-title">
-        <SectionHeading
-          id="leadership-title"
-          eyebrow="Leadership"
-          title="The people accountable for your outcome"
-        />
-        <ul className="grid gap-5 sm:grid-cols-2 lg:max-w-3xl">
-          {leadership.map((p, i) => (
-            <li
-              key={i}
-              className="flex items-center gap-4 rounded-xl border border-rule bg-white p-6"
-            >
-              <span className="inline-flex size-16 shrink-0 items-center justify-center rounded-full bg-ink text-white">
-                <UserRound className="size-8" aria-hidden="true" />
-              </span>
-              <div>
-                <h3 className="text-lg font-semibold">{p.name}</h3>
-                <p className="text-muted">{p.role}</p>
-              </div>
-            </li>
-          ))}
-        </ul>
-      </Section>
+      {leadership.length > 0 && (
+        <Section tone="grey" labelledBy="leadership-title">
+          <SectionHeading
+            id="leadership-title"
+            eyebrow="Leadership"
+            title="The people accountable for your outcome"
+          />
+          <ul className="grid gap-5 sm:grid-cols-2 lg:max-w-3xl">
+            {leadership.map((p, i) => (
+              <li
+                key={i}
+                className="flex items-center gap-4 rounded-xl border border-rule bg-white p-6"
+              >
+                <span className="inline-flex size-16 shrink-0 items-center justify-center rounded-full bg-ink text-white">
+                  <UserRound className="size-8" aria-hidden="true" />
+                </span>
+                <div>
+                  <h3 className="text-lg font-semibold">{p.name}</h3>
+                  <p className="text-muted">{p.role}</p>
+                </div>
+              </li>
+            ))}
+          </ul>
+        </Section>
+      )}
 
       <Section labelledBy="registered-title">
         <h2 id="registered-title" className="text-2xl font-bold">
