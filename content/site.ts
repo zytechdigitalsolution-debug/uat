@@ -7,7 +7,7 @@ import type { LinkItem } from "./types";
  */
 export const placeholders = {
   city: "[CITY]",
-  email: "[YOUR EMAIL]",
+  email: "contact@zytechdigitalsolutions.com",
   phone: "[YOUR PHONE]",
   address: "[YOUR ADDRESS]",
   legalCompanyName: "[LEGAL COMPANY NAME]",
