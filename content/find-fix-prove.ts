@@ -36,7 +36,7 @@ export const stages: Stage[] = [
     activities: [
       "Remediation sprints with your team",
       "Security tools deployed and run for you",
-      "24x7 monitoring through our SOC partner on the Managed and Complete plans",
+      "24x7 monitoring by our AI-driven SOC on the Managed and Complete plans",
       "Retest of every fix",
       "Monthly review of progress and new risks",
     ],
@@ -124,7 +124,7 @@ export const coverage: CoverageRow[] = [
   {
     area: "Detection and response",
     find: "Logging and alerting review",
-    fix: "24x7 SOC and MDR through our partner",
+    fix: "24x7 AI-driven SOC and MDR",
     prove: "Monitoring and incident reports",
   },
   {

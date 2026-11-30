@@ -49,7 +49,7 @@ export const model = {
   title: "Our model",
   body: [
     "Our team leads every engagement: assessments, fix plans, reporting and your relationship with us.",
-    "Vetted partners deliver specialist capabilities such as 24x7 SOC and MDR, security tools, consent platforms and certification audits. We select them, manage them and stay accountable for their work.",
+    "Vetted partners deliver specialist capabilities such as security tools, consent platforms and certification audits. We select them, manage them and stay accountable for their work.",
   ],
   points: [
     "One team accountable",

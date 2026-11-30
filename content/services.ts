@@ -99,8 +99,8 @@ export const serviceGroups: ServiceGroup[] = [
     intro: "Round-the-clock protection, run for you, with Zytech accountable for the outcome.",
     items: [
       {
-        title: "24x7 SOC and MDR",
-        body: "Managed SOC monitoring, detection and response through our partner.",
+        title: "24x7 AI-driven SOC and MDR",
+        body: "AI-driven SOC monitoring, detection and response, around the clock.",
       },
       {
         title: "Endpoint protection (EDR)",

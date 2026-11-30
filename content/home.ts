@@ -25,7 +25,7 @@ export const facts = [
   { value: "3", label: "steps: Find, Fix, Prove" },
   { value: "7", label: "core services" },
   { value: "12", label: "areas of security covered" },
-  { value: "24x7", label: "monitoring through our SOC partner" },
+  { value: "24x7", label: "AI-driven SOC monitoring" },
 ];
 
 export const about = {
@@ -38,7 +38,7 @@ export const about = {
   solutionTitle: "How we solve it",
   solution: [
     "Zytech owns the relationship and the result. We find your risks, work with your team to fix them, and collect evidence as the work happens.",
-    "Specialist capabilities such as 24x7 monitoring, security tools and certification audits come from vetted partners, managed by us under one contract and one monthly invoice.",
+    "Specialist capabilities such as security tools and certification audits come from vetted partners, managed by us under one contract and one monthly invoice.",
   ],
 };
 
@@ -66,7 +66,7 @@ export const focusAreas: CardItem[] = [
   },
   {
     title: "Managed monitoring",
-    body: "Managed SOC and MDR around the clock through our partner, with us accountable.",
+    body: "AI-driven SOC and MDR around the clock, with us accountable.",
     href: "/services#managed",
     icon: "activity",
     accent: "fix",
@@ -162,8 +162,8 @@ export const explorerServices: ExplorerService[] = [
     icon: "target",
   },
   {
-    title: "24x7 SOC and MDR",
-    body: "Managed SOC monitoring and response through our partner.",
+    title: "24x7 AI-driven SOC and MDR",
+    body: "AI-driven SOC monitoring and response, around the clock.",
     category: "managed",
     href: "/services#managed",
     icon: "activity",
@@ -281,9 +281,9 @@ export const industries = [
 
 export const partnerTypes: CardItem[] = [
   {
-    title: "SOC and MDR providers",
-    body: "24x7 monitoring, detection and response.",
-    icon: "activity",
+    title: "Cloud and hosting providers",
+    body: "Secure infrastructure for your applications and data.",
+    icon: "cloud",
   },
   {
     title: "Security tool vendors and distributors",
@@ -327,7 +327,7 @@ export const homeFaq: FaqItem[] = [
   },
   {
     q: "Who actually does the work?",
-    a: "Zytech owns the relationship and the outcome. Our team leads assessments, fixes and reporting. Vetted partners deliver specialist capabilities such as 24x7 SOC monitoring, security tools and certification audits, all managed by us under one contract.",
+    a: "Zytech owns the relationship and the outcome. Our team leads assessments, fixes and reporting. Our AI-driven SOC monitors you around the clock, and vetted partners deliver specialist capabilities such as security tools and certification audits, all managed by us under one contract.",
   },
   {
     q: "Can you help us with DPDP compliance?",

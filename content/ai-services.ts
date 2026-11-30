@@ -40,7 +40,7 @@ export const aiForSecurity: { title: string; intro: string; items: TitledItem[] 
   items: [
     {
       title: "AI-assisted alert triage",
-      body: "AI helps analysts in our partner SOC sort and prioritise alerts faster.",
+      body: "Our AI-driven SOC sorts and prioritises alerts, so analysts act on real threats faster.",
     },
     {
       title: "AI-driven phishing simulation",

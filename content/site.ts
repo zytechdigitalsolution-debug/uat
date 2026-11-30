@@ -79,7 +79,7 @@ export const servicesMenu: (LinkItem & { description: string })[] = [
   {
     label: "Managed security",
     href: "/services#managed",
-    description: "24x7 SOC and MDR, EDR, email security",
+    description: "24x7 AI-driven SOC and MDR, EDR, email security",
   },
   {
     label: "Security tools",

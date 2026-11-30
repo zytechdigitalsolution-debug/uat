@@ -26,7 +26,7 @@ export const plans: Plan[] = [
     includesFrom: "Everything in Foundation, plus:",
     features: [
       "Security tools deployed and run",
-      "24x7 monitoring through our SOC partner",
+      "24x7 monitoring by our AI-driven SOC",
       "Manpower support for fixes and retests",
     ],
   },
@@ -47,7 +47,7 @@ export const comparison: ComparisonRow[] = [
   { feature: "Technical audit", values: [true, true, true] },
   { feature: "Quarterly risk report", values: [true, true, true] },
   { feature: "Security tools deployed and run", values: [false, true, true] },
-  { feature: "24x7 monitoring through our SOC partner", values: [false, true, true] },
+  { feature: "24x7 monitoring by our AI-driven SOC", values: [false, true, true] },
   { feature: "Manpower support for fixes and retests", values: [false, true, true] },
   { feature: "vCISO", values: [false, false, true] },
   { feature: "VDPO (outsourced data protection officer)", values: [false, false, true] },
