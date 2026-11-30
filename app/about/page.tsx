@@ -38,7 +38,7 @@ export default function AboutPage() {
           ].map(({ title, body, icon: I, border, color }) => (
             <div
               key={title}
-              className={`rounded-xl border border-t-4 border-rule bg-white p-8 shadow-sm ${border}`}
+              className={`rounded-2xl border border-t-4 border-rule bg-white p-8 shadow-sm ${border}`}
             >
               <I className={`size-7 ${color}`} aria-hidden="true" />
               <h3 className="mt-3 text-2xl font-bold">{title}</h3>
@@ -73,7 +73,7 @@ export default function AboutPage() {
             {model.points.map((p) => (
               <li
                 key={p}
-                className="flex items-center gap-3 rounded-xl border border-rule bg-surface p-5 font-semibold"
+                className="flex items-center gap-3 rounded-2xl border border-rule bg-surface p-5 font-semibold"
               >
                 <Check className="size-5 shrink-0 text-prove" aria-hidden="true" />
                 {p}
@@ -94,7 +94,7 @@ export default function AboutPage() {
             {leadership.map((p, i) => (
               <li
                 key={i}
-                className="flex items-center gap-4 rounded-xl border border-rule bg-white p-6"
+                className="flex items-center gap-4 rounded-2xl border border-rule bg-white p-6"
               >
                 <span className="inline-flex size-16 shrink-0 items-center justify-center rounded-full bg-ink text-white">
                   <UserRound className="size-8" aria-hidden="true" />
@@ -115,7 +115,7 @@ export default function AboutPage() {
         </h2>
         <dl className="mt-6 grid gap-4 sm:grid-cols-3">
           {registeredDetails.map((d) => (
-            <div key={d.label} className="rounded-xl border border-rule p-5">
+            <div key={d.label} className="rounded-2xl border border-rule p-5">
               <dt className="text-sm font-semibold text-muted">{d.label}</dt>
               <dd className="mt-1 font-medium">{d.value}</dd>
             </div>

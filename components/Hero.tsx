@@ -16,12 +16,16 @@ export function Hero({ eyebrow, title, subtitle, actions, aside, size = "md" }: 
     <section className="on-dark hero-bg text-white">
       <div
         className={`container-content grid items-center gap-12 ${
-          size === "lg" ? "py-16 md:py-24" : "py-14 md:py-20"
+          size === "lg" ? "py-20 md:py-28" : "py-16 md:py-24"
         } ${aside ? "lg:grid-cols-[1.15fr_1fr]" : ""}`}
       >
         <div className="max-w-3xl">
           {eyebrow && (
-            <p className="mb-4 text-sm font-semibold tracking-wide text-soft uppercase">
+            <p className="mb-6 inline-flex items-center gap-2.5 rounded-full border border-white/15 bg-white/5 px-4 py-1.5 text-xs font-semibold tracking-[0.14em] text-soft uppercase backdrop-blur">
+              <span className="relative flex size-2" aria-hidden="true">
+                <span className="absolute inline-flex size-full animate-ping rounded-full bg-fix-bright opacity-60" />
+                <span className="relative inline-flex size-2 rounded-full bg-fix-bright" />
+              </span>
               {eyebrow}
             </p>
           )}

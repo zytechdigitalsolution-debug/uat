@@ -182,7 +182,7 @@ export function ContactForm() {
         ref={resultRef}
         tabIndex={-1}
         role="status"
-        className="rounded-xl border border-prove/30 bg-prove/5 p-8 text-center"
+        className="rounded-2xl border border-prove/30 bg-prove/5 p-8 text-center"
       >
         <CheckCircle2 className="mx-auto size-12 text-prove" aria-hidden="true" />
         <h2 className="mt-4 text-2xl font-bold">Message sent</h2>

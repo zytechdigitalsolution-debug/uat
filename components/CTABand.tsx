@@ -9,17 +9,19 @@ export function CTABand({
   body?: string;
 }) {
   return (
-    <section aria-labelledby="cta-band-title" className="on-dark hero-bg text-white">
-      <div className="container-content flex flex-col items-start gap-6 py-14 md:flex-row md:items-center md:justify-between md:py-16">
-        <div className="max-w-2xl">
-          <h2 id="cta-band-title" className="text-3xl font-bold md:text-4xl">
-            {title}
-          </h2>
-          <p className="mt-3 text-lg text-soft">{body}</p>
+    <section aria-labelledby="cta-band-title" className="bg-white py-16 md:py-20">
+      <div className="container-content">
+        <div className="on-dark flex flex-col items-start gap-8 overflow-hidden rounded-3xl red-panel px-7 py-12 text-white shadow-[0_30px_60px_-30px_rgb(200_22_29/0.6)] md:flex-row md:items-center md:justify-between md:px-14 md:py-14">
+          <div className="max-w-2xl">
+            <h2 id="cta-band-title" className="text-3xl font-bold md:text-4xl">
+              {title}
+            </h2>
+            <p className="mt-3 text-lg text-white/90">{body}</p>
+          </div>
+          <Link href={primaryCta.href} className="btn shrink-0 btn-light">
+            {primaryCta.label}
+          </Link>
         </div>
-        <Link href={primaryCta.href} className="btn shrink-0 btn-primary">
-          {primaryCta.label}
-        </Link>
       </div>
     </section>
   );

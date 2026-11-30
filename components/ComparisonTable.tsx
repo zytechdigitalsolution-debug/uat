@@ -37,7 +37,7 @@ export function ComparisonTable({
   const textual = rows.some((r) => r.values.some((v) => typeof v === "string"));
   return (
     <div
-      className="relative overflow-x-auto rounded-xl border border-rule bg-white"
+      className="relative overflow-x-auto rounded-2xl border border-rule bg-white"
       role="region"
       aria-label={caption}
       tabIndex={0}

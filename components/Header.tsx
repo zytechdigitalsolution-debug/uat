@@ -84,7 +84,7 @@ function ServicesDropdown({ active }: { active: boolean }) {
         hidden={!open}
         className="absolute top-full left-1/2 z-50 w-[22rem] -translate-x-1/2 pt-2"
       >
-        <ul className="rounded-xl border border-rule bg-white p-2 shadow-xl">
+        <ul className="rounded-2xl border border-rule bg-white p-2 shadow-xl">
           {servicesMenu.map((item) => (
             <li key={item.href}>
               <Link

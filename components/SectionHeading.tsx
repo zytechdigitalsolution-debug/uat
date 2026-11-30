@@ -23,14 +23,15 @@ export function SectionHeading({
     <div className={`mb-10 max-w-3xl md:mb-12 ${align === "center" ? "mx-auto text-center" : ""}`}>
       {eyebrow && (
         <p
-          className={`mb-3 text-sm font-semibold tracking-wide uppercase ${
+          className={`mb-4 inline-flex items-center gap-3 text-xs font-bold tracking-[0.18em] uppercase ${
             dark ? "text-fix-bright" : "text-fix"
           }`}
         >
+          <span className="h-0.5 w-8 rounded-full bg-current" aria-hidden="true" />
           {eyebrow}
         </p>
       )}
-      <Tag id={id} className="text-3xl leading-tight font-bold md:text-4xl">
+      <Tag id={id} className="text-3xl leading-tight font-bold md:text-[2.75rem] md:leading-[1.12]">
         {title}
       </Tag>
       {intro && (

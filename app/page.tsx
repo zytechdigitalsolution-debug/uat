@@ -80,33 +80,38 @@ export default function HomePage() {
       />
 
       {/* Facts strip */}
-      <section aria-label="Zytech at a glance" className="border-b border-rule bg-white">
-        <dl className="container-content grid grid-cols-2 gap-x-6 gap-y-8 py-10 md:grid-cols-4">
-          {facts.map((f) => (
-            <div key={f.label} className="flex flex-col-reverse justify-end">
-              <dt className="mt-1 text-sm text-muted md:text-base">{f.label}</dt>
-              <dd className="font-heading text-3xl font-bold text-ink md:text-4xl">{f.value}</dd>
-            </div>
-          ))}
-        </dl>
+      <section aria-label="Zytech at a glance" className="relative z-10 bg-surface pt-px">
+        <div className="container-content">
+          <dl className="-mt-12 grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-rule bg-rule shadow-[0_24px_50px_-28px_rgb(23_24_27/0.45)] md:grid-cols-4">
+            {facts.map((f) => (
+              <div
+                key={f.label}
+                className="flex flex-col-reverse justify-end bg-white px-6 py-7 md:px-8"
+              >
+                <dt className="mt-1 text-sm text-muted md:text-base">{f.label}</dt>
+                <dd className="font-heading text-3xl font-bold text-fix md:text-4xl">{f.value}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
       </section>
 
       {/* About */}
       <Section tone="grey" labelledBy="about-title">
         <SectionHeading id="about-title" eyebrow="Why Zytech" title={about.heading} />
         <div className="grid gap-6 md:grid-cols-2">
-          <div className="rounded-xl border border-t-4 border-rule border-t-fix bg-white p-7">
-            <h3 className="text-xl font-semibold">{about.problemTitle}</h3>
+          <div className="rounded-2xl border border-rule bg-white p-8 md:p-10">
+            <h3 className="text-2xl font-semibold">{about.problemTitle}</h3>
             {about.problem.map((p) => (
               <p key={p} className="mt-3 leading-relaxed text-muted">
                 {p}
               </p>
             ))}
           </div>
-          <div className="rounded-xl border border-t-4 border-rule border-t-prove bg-white p-7">
-            <h3 className="text-xl font-semibold">{about.solutionTitle}</h3>
+          <div className="on-dark rounded-2xl hero-bg p-8 text-white md:p-10">
+            <h3 className="text-2xl font-semibold">{about.solutionTitle}</h3>
             {about.solution.map((p) => (
-              <p key={p} className="mt-3 leading-relaxed text-muted">
+              <p key={p} className="mt-3 leading-relaxed text-soft">
                 {p}
               </p>
             ))}
@@ -142,7 +147,7 @@ export default function HomePage() {
         />
         <ol className="grid gap-5 md:grid-cols-3">
           {stages.map((s, i) => (
-            <li key={s.id} className="rounded-xl border border-white/10 bg-white/5 p-7">
+            <li key={s.id} className="rounded-2xl border border-white/10 bg-white/5 p-7">
               <span
                 className={`inline-flex size-10 items-center justify-center rounded-full font-heading font-bold text-white ${accentSolidBg[s.accent]}`}
               >
@@ -182,7 +187,7 @@ export default function HomePage() {
         />
         <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {audiences.map((a) => (
-            <li key={a.title} className="rounded-xl border border-rule bg-white p-6">
+            <li key={a.title} className="lift rounded-2xl border border-rule bg-white p-6">
               <Icon name={a.icon} className="size-6 text-find" />
               <h3 className="mt-3 text-lg font-semibold">{a.title}</h3>
               <p className="mt-2 leading-relaxed text-muted">{a.body}</p>
@@ -194,7 +199,7 @@ export default function HomePage() {
           {industries.map((ind) => (
             <li
               key={ind.label}
-              className="flex flex-col items-center gap-2 rounded-xl border border-rule bg-white px-3 py-5 text-center text-sm font-medium"
+              className="flex lift flex-col items-center gap-2 rounded-2xl border border-rule bg-white px-3 py-5 text-center text-sm font-medium"
             >
               <Icon name={ind.icon} className="size-6 text-prove" />
               {ind.label}

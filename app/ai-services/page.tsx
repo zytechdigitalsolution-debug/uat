@@ -48,7 +48,7 @@ export default function AiServicesPage() {
             <section
               key={data.title}
               aria-labelledby={`${data.title}-h`.replace(/\s+/g, "-")}
-              className={`rounded-xl border border-t-4 border-rule bg-white p-7 shadow-sm md:p-8 ${accent}`}
+              className={`rounded-2xl border border-t-4 border-rule bg-white p-7 shadow-sm md:p-8 ${accent}`}
             >
               <span
                 className={`inline-flex size-12 items-center justify-center rounded-xl ${iconClass}`}

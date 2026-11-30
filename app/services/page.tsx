@@ -45,7 +45,7 @@ function GroupSection({ group, tone }: { group: ServiceGroup; tone: "white" | "g
         {group.items.map((item) => (
           <li
             key={item.title}
-            className={`rounded-xl border border-t-4 border-rule bg-white p-5 ${accentBorder[group.accent]}`}
+            className={`rounded-2xl border border-t-4 border-rule bg-white p-5 ${accentBorder[group.accent]}`}
           >
             <h3 className="leading-snug font-semibold">{item.title}</h3>
             <p className="mt-2 text-sm leading-relaxed text-muted">{item.body}</p>

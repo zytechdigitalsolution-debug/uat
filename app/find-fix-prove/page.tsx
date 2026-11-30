@@ -60,7 +60,7 @@ export default function FindFixProvePage() {
             </div>
             <aside
               aria-labelledby={`${s.id}-deliverable`}
-              className={`rounded-xl border border-t-4 border-rule bg-white p-7 shadow-sm ${accentBorder[s.accent]}`}
+              className={`rounded-2xl border border-t-4 border-rule bg-white p-7 shadow-sm ${accentBorder[s.accent]}`}
             >
               <p className="text-xs font-semibold tracking-wide text-muted uppercase">
                 Deliverable
@@ -97,7 +97,7 @@ export default function FindFixProvePage() {
         />
         <ol className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6">
           {timeline.map((t, i) => (
-            <li key={t.title} className="rounded-xl border border-white/10 bg-white/5 p-5">
+            <li key={t.title} className="rounded-2xl border border-white/10 bg-white/5 p-5">
               <span className="font-heading text-sm font-bold text-fix-bright">
                 {String(i + 1).padStart(2, "0")}
               </span>
@@ -137,7 +137,10 @@ export default function FindFixProvePage() {
         <SectionHeading id="mapping-title" eyebrow="Plans" title="How the steps map to our plans" />
         <ul className="grid gap-5 md:grid-cols-3">
           {planMapping.map((p) => (
-            <li key={p.plan} className="flex flex-col rounded-xl border border-rule bg-white p-6">
+            <li
+              key={p.plan}
+              className="flex lift flex-col rounded-2xl border border-rule bg-white p-6"
+            >
               <p className="text-xs font-bold tracking-widest text-muted uppercase">{p.stages}</p>
               <h3 className="mt-1 text-xl font-semibold">{p.plan}</h3>
               <p className="mt-2 flex-1 leading-relaxed text-muted">{p.body}</p>

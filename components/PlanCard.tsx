@@ -10,7 +10,7 @@ export function PlanCard({ plan, compact = false }: { plan: Plan; compact?: bool
     <article
       id={compact ? undefined : plan.id}
       aria-labelledby={`plan-${plan.id}${compact ? "-teaser" : ""}`}
-      className={`relative flex h-full flex-col rounded-xl border border-t-4 bg-white p-7 ${accentBorder[plan.accent]} ${
+      className={`relative flex h-full lift flex-col rounded-2xl border border-t-4 bg-white p-7 ${accentBorder[plan.accent]} ${
         featured ? "border-fix shadow-lg ring-1 ring-fix" : "border-rule shadow-sm"
       }`}
     >

@@ -16,7 +16,7 @@ export function Accordion({
   const baseId = useId();
 
   return (
-    <div className="divide-y divide-rule rounded-xl border border-rule bg-white">
+    <div className="divide-y divide-rule rounded-2xl border border-rule bg-white">
       {items.map((item, i) => {
         const isOpen = open === i;
         const btnId = `${baseId}-q-${i}`;
