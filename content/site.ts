@@ -7,7 +7,7 @@ import type { LinkItem } from "./types";
  */
 export const placeholders = {
   city: "" as string,
-  email: "contact@zytechdigitalsolutions.com",
+  email: "info@zytechdigitalsolutions.com",
   /** Leave a value empty ("") to hide it everywhere on the site. */
   phone: "" as string,
   address: "" as string,
