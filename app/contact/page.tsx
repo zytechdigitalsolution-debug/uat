@@ -55,29 +55,33 @@ export default function ContactPage() {
                     )}
                   </span>
                 </li>
-                <li className="flex gap-3">
-                  <Phone className="mt-0.5 size-5 shrink-0 text-find" aria-hidden="true" />
-                  <span>
-                    <span className="sr-only">Phone: </span>
-                    {isPlaceholder(phone) ? (
-                      phone
-                    ) : (
-                      <a
-                        href={`tel:${phone.replace(/[^\d+]/g, "")}`}
-                        className="text-find underline"
-                      >
-                        {phone}
-                      </a>
-                    )}
-                  </span>
-                </li>
-                <li className="flex gap-3">
-                  <MapPin className="mt-0.5 size-5 shrink-0 text-find" aria-hidden="true" />
-                  <address className="not-italic">
-                    <span className="sr-only">Address: </span>
-                    {address}
-                  </address>
-                </li>
+                {phone && (
+                  <li className="flex gap-3">
+                    <Phone className="mt-0.5 size-5 shrink-0 text-find" aria-hidden="true" />
+                    <span>
+                      <span className="sr-only">Phone: </span>
+                      {isPlaceholder(phone) ? (
+                        phone
+                      ) : (
+                        <a
+                          href={`tel:${phone.replace(/[^\d+]/g, "")}`}
+                          className="text-find underline"
+                        >
+                          {phone}
+                        </a>
+                      )}
+                    </span>
+                  </li>
+                )}
+                {address && (
+                  <li className="flex gap-3">
+                    <MapPin className="mt-0.5 size-5 shrink-0 text-find" aria-hidden="true" />
+                    <address className="not-italic">
+                      <span className="sr-only">Address: </span>
+                      {address}
+                    </address>
+                  </li>
+                )}
               </ul>
             </section>
 

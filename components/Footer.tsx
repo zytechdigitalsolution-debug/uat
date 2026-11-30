@@ -36,16 +36,18 @@ export function Footer() {
                 </a>
               )}
             </p>
-            <p>
-              {isPlaceholder(phone) ? (
-                phone
-              ) : (
-                <a className="hover:text-white" href={`tel:${phone.replace(/[^\d+]/g, "")}`}>
-                  {phone}
-                </a>
-              )}
-            </p>
-            <p>{address}</p>
+            {phone && (
+              <p>
+                {isPlaceholder(phone) ? (
+                  phone
+                ) : (
+                  <a className="hover:text-white" href={`tel:${phone.replace(/[^\d+]/g, "")}`}>
+                    {phone}
+                  </a>
+                )}
+              </p>
+            )}
+            {address && <p>{address}</p>}
           </address>
         </div>
 

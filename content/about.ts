@@ -68,4 +68,4 @@ export const registeredDetails = [
   { label: "Legal name", value: site.legal.companyName },
   { label: "CIN", value: site.legal.cin },
   { label: "Registered address", value: site.contact.address },
-];
+].filter((d) => d.value !== "");

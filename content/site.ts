@@ -8,9 +8,10 @@ import type { LinkItem } from "./types";
 export const placeholders = {
   city: "[CITY]",
   email: "contact@zytechdigitalsolutions.com",
-  phone: "[YOUR PHONE]",
-  address: "[YOUR ADDRESS]",
-  legalCompanyName: "[LEGAL COMPANY NAME]",
+  /** Leave phone or address empty ("") to hide it everywhere on the site. */
+  phone: "" as string,
+  address: "" as string,
+  legalCompanyName: "Zytech Digital Solution Private Limited",
   cin: "[CIN]",
   founderName: "[FOUNDER NAME]",
   leaderName: "[LEADER NAME]",

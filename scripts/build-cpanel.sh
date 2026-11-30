@@ -5,7 +5,7 @@
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-SITE_URL="${SITE_URL:-https://www.your-domain.com}"
+SITE_URL="${SITE_URL:-https://zytechdigitalsolutions.com}"
 WORK="$(mktemp -d)"
 trap 'rm -rf "$WORK"' EXIT
 

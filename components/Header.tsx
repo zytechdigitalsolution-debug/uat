@@ -132,7 +132,7 @@ export function Header() {
           <p className="hidden sm:block">Security as a Service for growing businesses in India</p>
           <div className="flex items-center gap-4 sm:gap-6">
             <ContactLink kind="email" value={site.contact.email} />
-            <ContactLink kind="phone" value={site.contact.phone} />
+            {site.contact.phone && <ContactLink kind="phone" value={site.contact.phone} />}
           </div>
         </div>
       </div>
